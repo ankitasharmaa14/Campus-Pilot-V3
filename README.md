@@ -57,7 +57,7 @@ campus-pilot-react/
 - The original HTML, CSS, JavaScript, and README files should be kept as a backup while evaluating the React version.
 - Example timetable, attendance, CGPA, announcements, and expenses are demo data and should be replaced with your actual data before presenting if required.
 
-## Version 3 — Second evaluation
+## Version 3 — Third evaluation
 
 New routes: Examination Hub (exam dates, countdowns, syllabus checklist); Analytics & XP (computed metrics, achievements, study streak); Campus Assistant (local rule-based responses, not generative AI); Campus Explorer (editable schematic markers, not real campus geography); Campus Events (personal event planner, not real registration); Notifications (generated from tasks, exams and attendance). Attendance now supports subject creation, present/absent recording, target selection and prediction. Dashboard uses shared attendance, expenses, grade estimate, timetable and timer. The timer continues across routes and records completed focus sessions; reload resets the active timer. Added data persists in browser local storage. Original project files remain unchanged in original-files.
 
